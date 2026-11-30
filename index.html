@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Otonom Sistemler Teknikerliği</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <div class="brand">Otonom Sistemler</div>
+  <nav aria-label="Ana menü"><a href="#program">Program</a><a href="#dersler">Dersler</a><a href="#kariyer">Kariyer</a></nav>
+</header>
+
+<main>
+<div class="hero">
+  <div>
+    <h1>Kendi kararını veren makineleri kur ve bakımını yap.</h1>
+    <p>Otonom Sistemler Teknikerliği; robotların, insansız araçların ve akıllı makinelerin nasıl algıladığını, karar verdiğini ve harekete geçtiğini uygulamalı öğrenen bir önlisans alanıdır.</p>
+  </div>
+  <div class="stage">
+    <canvas id="sim" aria-label="Engellerden kaçarak hedefe giden otonom araç simülasyonu"></canvas>
+    <small>Araç sensörleriyle engelleri görür ve yolunu değiştirir. Engel eklemek için alana tıkla. <button id="reset" type="button">Temizle</button></small>
+  </div>
+</div>
+
+<section id="program">
+  <h2>Otonom sistem nasıl çalışır?</h2>
+  <p class="lead">Her otonom sistemin arkasında aynı döngü vardır. Teknikerlik eğitimi bu döngünün her adımını donanım ve yazılım düzeyinde kapsar.</p>
+  <div class="loop">
+    <div><span>1. Algıla</span><h3>Sensörler</h3><p>Kamera, lidar, ultrasonik sensör, GPS ve IMU ile çevreden veri toplanır.</p></div>
+    <div><span>2. Karar ver</span><h3>Yazılım</h3><p>Gömülü sistem veri işler, yol planlar ve engelden kaçınma kararını verir.</p></div>
+    <div><span>3. Harekete geç</span><h3>Aktüatörler</h3><p>Motor sürücüler ve servolar kararı fiziksel harekete çevirir.</p></div>
+  </div>
+</section>
+
+<section id="dersler">
+  <h2>Neler öğrenirsin?</h2>
+  <p class="lead">Ders adları okula göre değişir; çekirdek konular genellikle şunlardır.</p>
+  <div class="mods">
+    <div><h3>Elektrik ve elektronik</h3><ul><li>Devre analizi, lehimleme, ölçüm</li><li>Sensör ve motor sürücü devreleri</li></ul></div>
+    <div><h3>Gömülü sistemler</h3><ul><li>Mikrodenetleyici programlama</li><li>Arduino, Raspberry Pi, haberleşme protokolleri</li></ul></div>
+    <div><h3>Robotik ve kontrol</h3><ul><li>Robot kolları ve mobil robotlar</li><li>PID kontrol, ROS temelleri</li></ul></div>
+    <div><h3>İnsansız araçlar</h3><ul><li>İHA ve İKA montajı, kalibrasyonu, bakımı</li><li>Uçuş ve sürüş kontrol yazılımları</li></ul></div>
+    <div><h3>Yapay zekâ ve görüntü işleme</h3><ul><li>Python ile temel programlama</li><li>Nesne tanıma ve veri toplama</li></ul></div>
+    <div><h3>Staj ve uygulama</h3><ul><li>Atölye ve laboratuvar çalışmaları</li><li>Sektörde zorunlu staj</li></ul></div>
+  </div>
+</section>
+
+<section id="kariyer">
+  <h2>Mezun olunca nerede çalışılır?</h2>
+  <p class="lead">Savunma ve havacılık, otomotiv, tarım teknolojileri, lojistik ve üretim tesisleri otonom sistem bilen tekniker arar.</p>
+  <ul class="jobs">
+    <li>İHA bakım ve operasyon teknikeri</li>
+    <li>Robot sistemleri teknikeri</li>
+    <li>Otomasyon ve kontrol teknikeri</li>
+    <li>Test ve kalibrasyon teknikeri</li>
+    <li>Akıllı tarım sistemleri teknikeri</li>
+    <li>Lisans için dikey geçiş (DGS)</li>
+  </ul>
+</section>
+
+<div class="cta">
+  <h2>Tercih yapmadan önce</h2>
+  <p>Programın ders planını ve laboratuvar olanaklarını okulun resmî sayfasından ve YÖK Atlas’tan karşılaştır.</p>
+</div>
+</main>
+
+<footer>Otonom Sistemler Teknikerliği tanıtım sayfası. Ders içerikleri üniversiteye göre değişebilir.</footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
